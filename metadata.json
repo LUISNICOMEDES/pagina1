@@ -1,0 +1,7 @@
+{
+  "name": "Hospedaje NICO - Valle Sagrado, Cusco",
+  "description": "Alojamiento turístico en Huarán, Calca, Valle Sagrado de los Incas. Lujo accesible y autenticidad andina.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
